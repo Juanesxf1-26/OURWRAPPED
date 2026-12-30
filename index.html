@@ -76,7 +76,7 @@ const slides=[
 ()=>`<h1 class="px" style="font-size:7cqw">MISIÓN RECUERDOS</h1><p>Recoge la foto, la estrella y el corazón y llega al portal. Salta sobre los enemigos.</p><p>Celular: botones. Teclado: flechas o A/D, espacio para saltar, Shift para correr.</p><button id="go">Iniciar 🚀</button>`,
 ()=>`<p>Tus resultados</p><h1>Piloto oficial de mi corazón</h1><p>${pts==3?"Trivia perfecta: pole position.":"Siempre has sido mi ganadora."}</p><div class="col">${[["Trivia",pts+"/3"],["Recuerdos","3/3"],["Días",91],["Ganas de más","100%"]].map(x=>`<div><p>${x[0]}</p><h1>${x[1]}</h1></div>`).join("")}</div>`,
 ()=>`<div class="ph duo"></div>${ph("fotos/5.jpg","","big")}<p style="white-space:pre-line">${esc(C.carta)}</p><button id="end">Una última cosa ✨</button>`,
-()=>`<h1 style="text-align:center">Feliz tercer mes, mi corazón. Esto apenas comienza. Te adoro. 💗</h1>${Array.from({length:24},(_,i)=>`<span class="fl" style="left:${i*41%95}%;animation-delay:${i*.35}s">${i%3?"✦":"💗"}</span>`).join("")}<button id="re">Volver a vivirlo</button>`
+()=>`<h1 style="text-align:center">Feliz tercer mes, mi corazón. Quiero seguir compartiendo mi vida contigo. Te adoro. 💗</h1>${Array.from({length:24},(_,i)=>`<span class="fl" style="left:${i*41%95}%;animation-delay:${i*.35}s">${i%3?"✦":"💗"}</span>`).join("")}<button id="re">Volver a vivirlo</button>`
 ];
 const TR=3,G=4,L=6;
 function draw(){
