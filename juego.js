@@ -47,7 +47,7 @@ function startGame(done){
  const modal2=(html,label,then)=>{pause=true;clear();M.innerHTML=html+`<button>${label}</button>`;M.style.display="flex";M.querySelector("button").onclick=()=>{M.style.display="none";clear();pause=false;then&&then()}};
  function hurt(dir,fell){
   if(inv&&!fell)return;hp--;beep(120);inv=90;
-  if(hp<=0)return modal2('<p class="px">SIN VIDA</p><h2>Vuelve, piloto. Te espero.</h2>',"Reintentar",reset);
+  if(hp<=0)return modal2('<p class="px">SIN VIDA</p><h2>Vuelve a intentarlo. Te espero.</h2>',"Reintentar",reset);
   if(fell)spawn();else{p.vx=dir*2.5;p.vy=-3}
  }
  function step(){
