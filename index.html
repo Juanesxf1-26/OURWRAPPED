@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>US WRAPPED: 3 meses de nosotros</title>
+<title>OUR WRAPPED: 3 meses de nosotros</title>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;900&family=DM+Sans:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
@@ -61,14 +61,14 @@ const T=[["¿Dónde nos conocimos?",["Facultad de Enfermería","Poderosísima (N
 ["¿Qué fue lo primero que me enamoró de ti?",["Tus hermosos ojos","Tu forma de escribir poesía","Tu inteligencia"],"all"]];
 const P=["#5b21b6,#e83e8c","#ff6a00,#c2185b","#0b7a4b,#4c1d95","#e83e8c,#ff8a3d","#3b0764,#0f9d58"];
 const slides=[
-()=>`<p>30 sep – 30 dic 2026</p><h1>US WRAPPED</h1><h2>3 meses de nosotros</h2><div class="ph duo"></div><p>Dayanna, esta historia es toda tuya. Toca para empezar 💗</p>`,
-()=>`<p>Desde el 30 de septiembre van</p><div class="num">91</div><h2>días eligiéndonos</h2><p>O sea, 2.184 horas. Y sí, quería más.</p>`,
-()=>`<h2>Nuestra era, en datos nada científicos</h2>${[["Ganas de verte",100],["Probabilidad de que me saques una sonrisa",99],["Mi capacidad de disimular que me encantas",4]].map(d=>`<div><p>${d[0]}: ${d[1]}%</p><div class="bar"><b style="width:${d[1]}%"></b></div></div>`).join("")}`,
-()=>{if(q>2)return `<p>Puntuación final</p><div class="num">${pts}/3</div><h2>${pts==3?"Memoria de campeona 🏆":"Te amo igual 💗"}</h2><p>Toca para la misión espacial.</p>`;const t=T[q];return `<p>Trivia ${q+1} de 3</p><h2>${t[0]}</h2>${t[1].map((o,i)=>`<button data-a="${i}">${"ABC"[i]}. ${o}</button>`).join("")}<p id="fb"></p>`},
-()=>`<h1 class="px" style="font-size:7cqw">MISIÓN RECUERDOS</h1><p>Recoge la foto, la estrella y el corazón y llega al portal. Salta sobre los enemigos.</p><p>Celular: botones. Teclado: flechas o A/D, espacio para saltar, Shift para correr.</p><button id="go">Despegar 🚀</button>`,
-()=>`<p>Tus resultados</p><h1>Piloto oficial de mi corazón</h1><p>${pts==3?"Trivia perfecta: pole position.":"Ganaste en estilo, que también cuenta."}</p><div class="col">${[["Trivia",pts+"/3"],["Recuerdos",got+"/3"],["Días",91],["Ganas de más","100%"]].map(x=>`<div><p>${x[0]}</p><h1>${x[1]}</h1></div>`).join("")}</div>`,
+()=>`<p>30 sep – 30 dic 2026</p><h1>OUR WRAPPED</h1><h2>3 meses de nosotros</h2><div class="ph duo"></div><p>Dayanna, Gracias por compartir tu historia conmigo. Toca para empezar 💗</p>`,
+()=>`<p>Desde el 30 de septiembre van</p><div class="num">91</div><h2>días eligiéndonos</h2><p>O sea, 2.184 horas.</p>`,
+()=>`<h2>Datos muy científicos sacados por el musico-ingeniero</h2>${[["Ganas de verte",100],["Probabilidad de que me saques una sonrisa",99],["Mi capacidad de disimular que me encantas",4]].map(d=>`<div><p>${d[0]}: ${d[1]}%</p><div class="bar"><b style="width:${d[1]}%"></b></div></div>`).join("")}`,
+()=>{if(q>2)return `<p>Puntuación final</p><div class="num">${pts}/3</div><h2>${pts==3?"Una muy buena memoria 🏆":"Te adoro igual 💗"}</h2><p>Toca para una misión especial.</p>`;const t=T[q];return `<p>Trivia ${q+1} de 3</p><h2>${t[0]}</h2>${t[1].map((o,i)=>`<button data-a="${i}">${"ABC"[i]}. ${o}</button>`).join("")}<p id="fb"></p>`},
+()=>`<h1 class="px" style="font-size:7cqw">MISIÓN RECUERDOS</h1><p>Recoge la foto, la estrella y el corazón y llega al portal. Salta sobre los enemigos.</p><p>Celular: botones. Teclado: flechas o A/D, espacio para saltar, Shift para correr.</p><button id="go">Iniciar 🚀</button>`,
+()=>`<p>Tus resultados</p><h1>Piloto oficial de mi corazón</h1><p>${pts==3?"Trivia perfecta: pole position.":"Siempre has sido mi ganadora."}</p><div class="col">${[["Trivia",pts+"/3"],["Recuerdos","3/3"],["Días",91],["Ganas de más","100%"]].map(x=>`<div><p>${x[0]}</p><h1>${x[1]}</h1></div>`).join("")}</div>`,
 ()=>`<div class="ph duo"></div>${ph("fotos/5.jpg","","big")}<p style="white-space:pre-line">${esc(C.carta)}</p><button id="end">Una última cosa ✨</button>`,
-()=>`<h1 style="text-align:center">Feliz tercer mes, mi corazón. Esto apenas comienza. Te amo. 💗</h1>${Array.from({length:24},(_,i)=>`<span class="fl" style="left:${i*41%95}%;animation-delay:${i*.35}s">${i%3?"✦":"💗"}</span>`).join("")}<button id="re">Volver a vivirlo</button>`
+()=>`<h1 style="text-align:center">Feliz tercer mes, mi corazón. Esto apenas comienza. Te adoro. 💗</h1>${Array.from({length:24},(_,i)=>`<span class="fl" style="left:${i*41%95}%;animation-delay:${i*.35}s">${i%3?"✦":"💗"}</span>`).join("")}<button id="re">Volver a vivirlo</button>`
 ];
 const TR=3,G=4,L=6;
 function draw(){
